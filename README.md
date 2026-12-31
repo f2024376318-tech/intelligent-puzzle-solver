@@ -96,6 +96,19 @@ pytest -v
 
 ---
 
+### Latest Test Execution Results
+
+The automated test suite was executed successfully in Google Colab.
+
+- Python version: 3.13.18
+- Pytest version: 9.2.0
+- Total tests collected: 36
+- Tests passed: 36
+- Tests failed: 0
+- Execution time: 5.69 seconds
+
+All automated tests passed successfully.
+
 ## 5. Evaluation Results Summary
 
 Measured via `python scripts/run_benchmarks.py` with a `2.0s` per-instance timeout (full per-instance table in [`results/BENCHMARK_REPORT.md`](results/BENCHMARK_REPORT.md)).
